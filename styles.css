@@ -306,8 +306,8 @@
   .about-hero-sub{margin-top:4px !important;}
   .accent-strip{
     height:2.5px;
-    background:linear-gradient(90deg, transparent, #FF3864 15%, #FF3864 85%, transparent);
-    box-shadow:0 0 16px 1px rgba(255,56,100,0.7);
+    background:linear-gradient(90deg, transparent, var(--gold) 15%, var(--gold) 85%, transparent);
+    box-shadow:0 0 16px 1px rgba(205,174,124,0.5);
     position:relative;
   }
   .page-hero.about-photo-hero{min-height:340px; display:flex; align-items:center; padding-top:60px; padding-bottom:60px;}
